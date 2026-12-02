@@ -1,0 +1,402 @@
+{
+  "name": "Seychelles",
+  "slug": "seychelles",
+  "iso2": "SC",
+  "accent": "#003F87",
+  "capital": "Victoria",
+  "officialName": "Republic of Seychelles",
+  "tagline": "Victoria desks for President Patrick Herminie",
+  "population": "About 120,000",
+  "departmentsOnline": 6,
+  "languages": [
+    "Seychellois Creole",
+    "English",
+    "French"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Names President Patrick Herminie and the Victoria Cabinet",
+    "Separates health, education, homeland security and the environment portfolio",
+    "Routes by island and district, from Victoria and Anse Royale to Praslin and La Digue"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "homeland",
+    "transport",
+    "environment"
+  ],
+  "nationalFocus": "District counters under President Patrick Herminie's Cabinet in Victoria.",
+  "geo": {
+    "levels": [
+      "Island",
+      "District",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Mahé",
+        "districts": [
+          {
+            "name": "Victoria",
+            "areas": [
+              "English River",
+              "Mont Fleuri"
+            ]
+          },
+          {
+            "name": "Anse Royale",
+            "areas": [
+              "Anse Royale",
+              "Anse Boileau"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Praslin",
+        "districts": [
+          {
+            "name": "Grand Anse",
+            "areas": [
+              "Grand Anse",
+              "Amitié"
+            ]
+          },
+          {
+            "name": "Baie Sainte Anne",
+            "areas": [
+              "Baie Sainte Anne",
+              "Anse Volbert"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "La Digue",
+        "districts": [
+          {
+            "name": "La Digue",
+            "areas": [
+              "La Passe",
+              "L'Union"
+            ]
+          },
+          {
+            "name": "Anse Source d'Argent",
+            "areas": [
+              "Anse Source d'Argent",
+              "Grande Anse"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The President is head of state and head of government and appoints the Cabinet.",
+  "executive": "President Patrick Herminie leads the Cabinet from Victoria. Checked 2 December 2026.",
+  "repoDescription": "Seychelles citizen desk for President Patrick Herminie's Cabinet in Victoria, including the health ministry, the education ministry, and the Ministry of Finance.",
+  "sources": [
+    "https://www.statehouse.gov.sc/",
+    "https://en.wikipedia.org/wiki/List_of_presidents_of_Seychelles"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry for Victoria Hospital, regional health centres and the health programmes on the inner islands.",
+      "services": [
+        {
+          "name": "Health-centre card",
+          "description": "Open a card at the health centre for your district."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the centre for a referral into Victoria Hospital."
+        },
+        {
+          "name": "Immunisation entry",
+          "description": "Ask the centre to record a missing immunisation."
+        }
+      ],
+      "commonIssues": [
+        "Card still held on another island",
+        "Referral has no centre stamp",
+        "Dose given on another island is missing"
+      ],
+      "documentTips": [
+        "Bring a national identity document.",
+        "The hospital looks for the stamp and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a health-centre card",
+          "steps": [
+            {
+              "title": "Name the island",
+              "body": "Mahé and Praslin are different centres."
+            },
+            {
+              "title": "Keep the stamped slip",
+              "body": "Do not travel on an unsigned note."
+            },
+            {
+              "title": "Bring identity",
+              "body": "A verbal list is not written on without it."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education and Human Resource Development",
+      "icon": "GraduationCap",
+      "description": "The education ministry for schools and human-resource development programmes. Residents file this with the office that holds the portfolio.",
+      "services": [
+        {
+          "name": "Public-school place",
+          "description": "Apply for a place in a public school."
+        },
+        {
+          "name": "School-record extract",
+          "description": "Request the school record an employer has asked to see."
+        },
+        {
+          "name": "Training-course enrolment",
+          "description": "Enrol an adult in a human-resource course."
+        }
+      ],
+      "commonIssues": [
+        "School says the district is outside its zone",
+        "Record uses an old spelling",
+        "Course full for the island"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's identity are required.",
+        "Ask the office to follow the birth certificate."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a public-school place",
+          "steps": [
+            {
+              "title": "Name the district",
+              "body": "Victoria and Anse Royale do not share one roll."
+            },
+            {
+              "title": "Match the birth certificate",
+              "body": "Two spellings cause the extract to be questioned."
+            },
+            {
+              "title": "Name the island",
+              "body": "A national notice is not a class list."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance, Economic Planning and Trade",
+      "icon": "Banknote",
+      "description": "The finance ministry, which also holds economic planning and trade in the current Cabinet.",
+      "services": [
+        {
+          "name": "Tax-account question",
+          "description": "Ask about a tax account for a Victoria business."
+        },
+        {
+          "name": "Trade-licence pointer",
+          "description": "Ask whether a trade licence sits with finance or with another portfolio."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a treasury receipt already paid."
+        }
+      ],
+      "commonIssues": [
+        "Account still filed in another district",
+        "Question sent with no activity description",
+        "Copy requested without the month"
+      ],
+      "documentTips": [
+        "Quote any account number and the district.",
+        "Describe the activity and the district."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a tax account",
+          "steps": [
+            {
+              "title": "Name the district",
+              "body": "A business name is not unique."
+            },
+            {
+              "title": "Describe the activity",
+              "body": "A shop nickname is not a licence."
+            },
+            {
+              "title": "Give the month",
+              "body": "The treasury will not search a whole year on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "homeland",
+      "name": "Ministry of Homeland Security and Civil Affairs",
+      "icon": "Shield",
+      "description": "The homeland-security and civil-affairs ministry for identity, immigration and police clearances.",
+      "services": [
+        {
+          "name": "Identity-document status",
+          "description": "Ask about a national identity document already applied for."
+        },
+        {
+          "name": "Police-clearance request",
+          "description": "Request a police clearance for work or travel."
+        },
+        {
+          "name": "Immigration-file enquiry",
+          "description": "Ask about an immigration file."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the birth record",
+        "Clearance delayed because prints were not taken",
+        "File number not recognised"
+      ],
+      "documentTips": [
+        "The birth record has to be attached.",
+        "The passport and a stated purpose are required."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a police clearance",
+          "steps": [
+            {
+              "title": "Attach the birth record",
+              "body": "The office will not open identity from a school card alone."
+            },
+            {
+              "title": "State the purpose",
+              "body": "A clearance for one purpose is not reused for another."
+            },
+            {
+              "title": "Use both numbers",
+              "body": "A name search is not reliable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport, Port and Civil Aviation",
+      "icon": "Plane",
+      "description": "The transport ministry for the port, civil aviation and land transport on the islands.",
+      "services": [
+        {
+          "name": "Driving-licence renewal",
+          "description": "Renew a driving licence through the transport office."
+        },
+        {
+          "name": "Port-pass enquiry",
+          "description": "Ask how a port pass is requested."
+        },
+        {
+          "name": "Vehicle-record transfer",
+          "description": "Transfer a vehicle to a new owner."
+        }
+      ],
+      "commonIssues": [
+        "Licence photo rejected",
+        "Request missing the employer",
+        "Still recorded to the seller"
+      ],
+      "documentTips": [
+        "The office publishes the photo rules.",
+        "Name the port and the employer."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew a driving licence",
+          "steps": [
+            {
+              "title": "Name the island",
+              "body": "A Praslin file is not a Victoria file by accident."
+            },
+            {
+              "title": "Name the port",
+              "body": "Victoria and Baie Sainte Anne are not the same pass."
+            },
+            {
+              "title": "Use both identities",
+              "body": "A payment alone does not transfer the name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Ministry of Environment, Climate, Energy and Natural Resources",
+      "icon": "Zap",
+      "description": "The environment ministry, which also holds climate, energy and natural resources.",
+      "services": [
+        {
+          "name": "Utilities connection",
+          "description": "Ask for a power or water connection."
+        },
+        {
+          "name": "Environmental note",
+          "description": "Ask whether shoreline work needs an environmental note."
+        },
+        {
+          "name": "Energy-account question",
+          "description": "Ask about an energy account already opened."
+        }
+      ],
+      "commonIssues": [
+        "Quote uses an old locality",
+        "Request sent without a sketch",
+        "Account still in a previous occupier's name"
+      ],
+      "documentTips": [
+        "Name the island and the district.",
+        "Show the district and how close the work is to the water."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a utilities connection",
+          "steps": [
+            {
+              "title": "Name the district",
+              "body": "English River and Anse Royale are different crews."
+            },
+            {
+              "title": "Wait for the written note",
+              "body": "Do not start shoreline work on a verbal answer."
+            },
+            {
+              "title": "Quote the account",
+              "body": "Paying a bill does not transfer the name."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
